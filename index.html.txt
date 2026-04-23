@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NHMS脫苦海 - Farewell Party</title>
+    <!-- 引入 Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&family=Pacifico&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background-color: #f8fafc;
+        }
+        .glass-morphism {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+        .vibrant-btn {
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px -1px rgba(99, 102, 241, 0.2);
+        }
+        .vibrant-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(99, 102, 241, 0.3);
+        }
+        .hero-container {
+            width: 100%;
+            position: relative;
+            line-height: 0;
+        }
+        .hero-image-tag {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.35);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            padding: 1rem;
+            line-height: normal;
+        }
+        .farewell-gradient {
+            background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+        }
+    </style>
+</head>
+<body class="p-4 sm:p-6 lg:p-8">
+
+    <div class="max-w-md mx-auto glass-morphism rounded-3xl shadow-2xl overflow-hidden border border-gray-100">
+        
+        <!-- 置頂圖片區塊 -->
+        <div class="hero-container">
+            <img src="https://media.makeameme.org/created/farewell-but-not-fbcf800108.jpg" alt="Farewell Meme" class="hero-image-tag">
+            <div class="hero-overlay">
+                <span class="text-5xl mb-2">🕊️</span>
+                <h1 class="text-3xl font-black tracking-widest text-center shadow-sm">NHMS脫苦海</h1>
+                <p class="text-sm opacity-90 mt-2 font-medium uppercase tracking-tighter text-center">Farewell Party</p>
+            </div>
+        </div>
+
+        <!-- 活動摘要 -->
+        <div class="p-6 text-center">
+            <p class="text-indigo-600 font-black text-2xl italic tracking-widest">"Bye Bye 你條尾 👋"</p>
+        </div>
+
+        <!-- 活動詳情列表 -->
+        <div class="px-6 space-y-4">
+            <div class="flex items-center p-4 bg-white rounded-2xl shadow-sm border border-indigo-50">
+                <div class="text-2xl mr-4">📅</div>
+                <div>
+                    <p class="text-xs text-indigo-400 font-bold uppercase tracking-wider">日期時間</p>
+                    <p class="text-gray-800 font-bold">2026年5月4日 (星期一)</p>
+                    <p class="text-gray-500 text-sm">18:00 - 23:00</p>
+                </div>
+            </div>
+
+            <div class="flex items-center p-4 bg-white rounded-2xl shadow-sm border border-indigo-50">
+                <div class="text-2xl mr-4">📍</div>
+                <div class="flex-grow">
+                    <p class="text-xs text-indigo-400 font-bold uppercase tracking-wider">聚會地點</p>
+                    <p class="text-gray-800 font-bold">SPACO HK - Room A</p>
+                    <p class="text-gray-500 text-sm">詳情請參閱場地官網或群組訊息</p>
+                </div>
+                <a href="https://www.spacohk.com/sw22photos" target="_blank" title="查看場地相簿" class="bg-indigo-50 text-indigo-600 p-2 rounded-full hover:bg-indigo-100 transition">
+                    📸
+                </a>
+            </div>
+
+            <div class="flex items-center p-4 bg-white rounded-2xl shadow-sm border border-indigo-50">
+                <div class="text-2xl mr-4">💰</div>
+                <div>
+                    <p class="text-xs text-indigo-400 font-bold uppercase tracking-wider">預計收費</p>
+                    <div class="flex items-baseline">
+                        <span class="text-gray-800 font-bold text-lg">$300</span>
+                        <span class="text-gray-400 text-xs ml-2">/ 位 (不含食物)</span>
+                    </div>
+                    <p class="text-rose-500 text-xs font-medium mt-1">＊外賣費用將按最終單據另計</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 快速動作 -->
+        <div class="p-6 space-y-3">
+            <a href="https://www.spacohk.com/sw22photos" target="_blank" class="block w-full text-center farewell-gradient text-white py-4 rounded-2xl font-bold vibrant-btn text-lg">
+                場地設施及相簿 🔎
+            </a>
+            
+            <div class="bg-gray-50 p-4 rounded-2xl border border-gray-100">
+                <h3 class="text-gray-700 font-bold text-sm mb-2 flex items-center">
+                    <span class="mr-2">💡</span> Party 亮點
+                </h3>
+                <ul class="text-gray-600 text-xs space-y-1.5 ml-1">
+                    <li>• <strong>Farewell 派對：</strong> 大家一齊賀佢脫離苦海</li>
+                    <li>• <strong>豐富娛樂：</strong> 自動麻雀、Switch、波波池、Poker</li>
+                    <li>• <strong>Chill 天台：</strong> 設有 700 呎私家天台</li>
+                    <li>• <strong>飲食安排：</strong> 當晚叫外賣，不設 BBQ</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- 互動建議區 (已移出按鈕選擇) -->
+        <div class="px-6 pb-8">
+            <div class="border-t border-gray-100 pt-6">
+                <h3 class="font-bold text-gray-800 mb-4 text-center text-lg">🍕 最後一餐想食咩？</h3>
+                
+                <div class="relative">
+                    <textarea id="otherInput" rows="3" placeholder="請輸入外賣食物建議..." class="w-full p-4 bg-gray-50 border border-transparent rounded-2xl text-sm outline-none focus:bg-white focus:border-indigo-200 transition resize-none shadow-inner"></textarea>
+                    <button onclick="submitSuggestion()" class="mt-3 w-full farewell-gradient text-white py-3 rounded-xl font-bold shadow-md vibrant-btn">提交建議</button>
+                </div>
+                <div id="statusMsg" class="hidden mt-3 text-center text-indigo-600 text-xs font-bold animate-pulse">✅ 已收到！我們會認真考慮～</div>
+            </div>
+        </div>
+
+        <!-- 底部 -->
+        <div class="bg-gray-50 p-4 text-center border-t border-gray-100">
+            <p class="text-gray-400 text-xs font-medium">Please RSVP by 25 Apr 2026</p>
+        </div>
+    </div>
+
+    <script>
+        function submitSuggestion() {
+            const input = document.getElementById('otherInput');
+            if (input.value.trim() !== "") {
+                showStatus("已紀錄建議：" + input.value);
+                input.value = "";
+            }
+        }
+
+        function showStatus(msg) {
+            const el = document.getElementById('statusMsg');
+            el.innerText = "✅ " + msg;
+            el.classList.remove('hidden');
+            setTimeout(() => el.classList.add('hidden'), 3000);
+        }
+    </script>
+</body>
+</html>
